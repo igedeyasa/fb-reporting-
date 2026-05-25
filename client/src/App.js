@@ -4,6 +4,7 @@ import Navbar from './components/Navbar';
 import Login from './pages/Login';
 import Dashboard from './pages/Dashboard';
 import ReportForm from './pages/ReportForm';
+import ClockPage from './pages/ClockPage';
 import './App.css';
 
 function App() {
@@ -65,6 +66,12 @@ function App() {
           path="/report" 
           element={
             isAuthenticated ? <ReportForm user={user} /> : <Navigate to="/login" />
+          } 
+        />
+        <Route 
+          path="/clock" 
+          element={
+            isAuthenticated ? <ClockPage /> : <Navigate to="/login" />
           } 
         />
         <Route path="*" element={<Navigate to={isAuthenticated ? "/" : "/login"} />} />

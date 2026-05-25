@@ -26,6 +26,9 @@ function NavbarComponent({ user, onLogout }) {
             <Nav.Link as={Link} to="/report" className="mx-2">
               New Report
             </Nav.Link>
+            <Nav.Link as={Link} to="/clock" className="mx-2">
+              🕐 Clock
+            </Nav.Link>
             <div className="d-flex align-items-center ms-3">
               <span className="me-3">
                 👤 {user?.name || 'User'}

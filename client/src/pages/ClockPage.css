@@ -1,0 +1,217 @@
+.clock-page-container {
+  min-height: 100vh;
+  background-color: #f5f5f5;
+  padding: 20px 0;
+}
+
+.clock-tabs {
+  border-bottom: 2px solid #667eea;
+}
+
+.clock-tabs .nav-link {
+  color: #666;
+  font-weight: 500;
+  border-bottom: 3px solid transparent;
+  transition: all 0.3s ease;
+}
+
+.clock-tabs .nav-link:hover {
+  color: #667eea;
+  border-bottom-color: #667eea;
+}
+
+.clock-tabs .nav-link.active {
+  color: #667eea;
+  border-bottom-color: #667eea;
+  background: none;
+}
+
+.tab-content {
+  padding: 30px 0;
+}
+
+.analog-container {
+  padding: 20px 0;
+}
+
+.analog-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.analog-card {
+  background: white;
+  border-radius: 15px;
+  padding: 25px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+.analog-card:hover {
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+  transform: translateY(-5px);
+}
+
+.analog-card h4 {
+  color: #333;
+  margin-bottom: 20px;
+  font-weight: 600;
+}
+
+.selection-card {
+  border: none;
+  border-radius: 15px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+}
+
+.selection-card .card-header {
+  border-radius: 15px 15px 0 0;
+  border-bottom: 2px solid #e9ecef;
+  padding: 1.5rem;
+  font-size: 1.1rem;
+}
+
+.selection-card .card-body {
+  padding: 2rem;
+}
+
+.selection-card .btn {
+  border-radius: 8px;
+  padding: 0.75rem 1.5rem;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.selection-card .btn-primary {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border: none;
+}
+
+.selection-card .btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
+}
+
+.selection-card .btn-outline-primary {
+  color: #667eea;
+  border-color: #667eea;
+}
+
+.selection-card .btn-outline-primary:hover {
+  background: #667eea;
+  border-color: #667eea;
+  transform: translateY(-2px);
+}
+
+.custom-clocks-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+  padding: 20px 0;
+}
+
+.custom-clock-card {
+  background: white;
+  border-radius: 15px;
+  padding: 20px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+.custom-clock-card:hover {
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+  transform: translateY(-5px);
+}
+
+.custom-clock-card h5 {
+  color: #333;
+  font-weight: 600;
+  margin-bottom: 15px;
+  font-size: 1rem;
+}
+
+@media (max-width: 768px) {
+  .analog-grid {
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+  }
+
+  .custom-clocks-grid {
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 15px;
+  }
+
+  .analog-card,
+  .custom-clock-card {
+    padding: 15px;
+  }
+
+  .selection-card .card-body {
+    padding: 1.5rem;
+  }
+
+  .clock-page-container {
+    padding: 10px 0;
+  }
+
+  .tab-content {
+    padding: 20px 0;
+  }
+}
+
+@media (max-width: 480px) {
+  .analog-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .custom-clocks-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .selection-card .btn {
+    padding: 0.5rem 1rem;
+    font-size: 0.9rem;
+  }
+}
+
+@keyframes slideInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.analog-card,
+.custom-clock-card,
+.selection-card {
+  animation: slideInUp 0.5s ease-out;
+}
+
+.analog-card:nth-child(2) {
+  animation-delay: 0.1s;
+}
+
+.analog-card:nth-child(3) {
+  animation-delay: 0.2s;
+}
+
+.analog-card:nth-child(4) {
+  animation-delay: 0.3s;
+}
+
+.analog-card:nth-child(5) {
+  animation-delay: 0.4s;
+}
+
+.analog-card:nth-child(6) {
+  animation-delay: 0.5s;
+}
